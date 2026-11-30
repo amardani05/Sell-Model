@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-27T18:08:31.056155Z",
+  "generated_at": "2026-11-30T17:16:35.770213Z",
   "model": "Relative Sell Model (sector neutral relative underperformance ranking)",
-  "universe_size": 988,
+  "universe_size": 968,
   "n_sectors": 11,
   "n_cross_sections": 203,
-  "prices_through": "2026-11-25",
-  "price_staleness_days": 2,
+  "prices_through": "2026-11-27",
+  "price_staleness_days": 1,
   "rebalance_freq": "M",
   "selection_index": "S&P 600",
-  "n_selection": 602,
+  "n_selection": 584,
   "n_quarterly_cross_sections": 68,
-  "panel_rows": 200564,
+  "panel_rows": 196504,
   "n_delisted_carried": 0,
   "horizon": "4q",
   "horizon_label": "4Q",
@@ -59,16 +59,16 @@
   "default_score": "score_ml",
   "membership_point_in_time": false,
   "index_counts": {
-    "S&P 600": 574,
-    "S&P 400": 386
+    "S&P 600": 562,
+    "S&P 400": 384
   },
   "use_estimate_factors": false,
   "diagnostics": {
     "placebo": {
-      "real_ic": 0.07005487024820901,
-      "real_t": 3.7813105780298,
-      "placebo_ic_mean": 0.00033484177319052327,
-      "placebo_ic_std": 0.002587777763083998,
+      "real_ic": 0.0690274209128596,
+      "real_t": 3.722611179217034,
+      "placebo_ic_mean": -0.0012157238704921807,
+      "placebo_ic_std": 0.0021548479060632315,
       "tolerance": 0.03,
       "passed": true
     },
@@ -79,7 +79,7 @@
         "passed": true
       },
       "price_factor_truncation": {
-        "checked": 19057,
+        "checked": 19009,
         "mismatches": 0,
         "passed": true
       },
