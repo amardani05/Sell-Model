@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T12:53:10.614731Z",
+  "generated_at": "2026-12-09T14:35:47.057556Z",
   "model": "Relative Sell Model (sector neutral relative underperformance ranking)",
   "universe_size": 988,
   "n_sectors": 11,
   "n_cross_sections": 204,
-  "prices_through": "2026-12-07",
+  "prices_through": "2026-12-08",
   "price_staleness_days": 1,
   "rebalance_freq": "M",
   "selection_index": "S&P 600",
@@ -59,16 +59,16 @@
   "default_score": "score_ml",
   "membership_point_in_time": false,
   "index_counts": {
-    "S&P 600": 574,
+    "S&P 600": 573,
     "S&P 400": 383
   },
   "use_estimate_factors": false,
   "diagnostics": {
     "placebo": {
-      "real_ic": 0.06956843436424584,
-      "real_t": 3.782141278672876,
-      "placebo_ic_mean": 0.0003731729849920743,
-      "placebo_ic_std": 0.0026553609320860636,
+      "real_ic": 0.06953486120610783,
+      "real_t": 3.7767703031757143,
+      "placebo_ic_mean": 0.0003665766205068375,
+      "placebo_ic_std": 0.0026375534992440553,
       "tolerance": 0.03,
       "passed": true
     },
